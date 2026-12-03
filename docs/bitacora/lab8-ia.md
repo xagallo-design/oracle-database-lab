@@ -21,7 +21,7 @@ Alumno: E023
 - **Herramienta:** ChatGPT.
 - **Prompt (literal, copiado tal cual):** "Indícame cómo organizar las referencias a mis archivos de evidencia en Markdown para que tengan un formato uniforme, sin modificar los archivos originales ni sus resultados".
 - **Código recibido (el fragmento, o la ruta del archivo donde está):** No aplica.
-- **Dónde lo usé (parte, script o pregunta):** Referencias a evidencias en docs/bitacora/lab7-respuestas.md.
+- **Dónde lo usé (parte, script o pregunta):** Referencias a evidencias en docs/bitacora/lab8-respuestas.md.
 - **Propósito (para qué lo necesitaba):** Mejorar la presentación y legibilidad de la documentación.
 - **Qué hace (con mis palabras; línea a línea si es SQL corto):** Unifica el formato de las referencias a las evidencias, respetando sus nombres y contenido original.
 - **Evidencia de ejecución (archivo de docs/bitacora/lab8/evidencia con mi cabecera):** No aplica.
