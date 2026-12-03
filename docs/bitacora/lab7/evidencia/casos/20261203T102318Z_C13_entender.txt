@@ -1,0 +1,23 @@
+== EVIDENCIA alumno=E023 hora=2026-12-03T10:23:18Z origen=t6/C13_entender
+== EVIDENCIA contenedor=5c33c64d7289 dbid=1509902213 arranque=2026-12-03T10:02:45 scn=8323147
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF SERVEROUTPUT OFF
+
+0 rows deleted.
+
+Explained.
+
+FUENTE         FILAS
+--------- ----------
+estimadas     250000
+reales        185277
+
+2 rows selected.
+
+Rollback complete.
+
+-- Lectura: sin histograma, el optimizador reparte las filas por igual entre los 4 estados (1/4 = 250 000).
