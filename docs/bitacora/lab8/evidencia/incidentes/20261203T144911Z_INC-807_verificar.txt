@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E023 hora=2026-12-03T14:49:11Z origen=t8/INC-807_verificar
+== EVIDENCIA contenedor=5c33c64d7289 dbid=1509902213 arranque=2026-12-03T14:44:50 scn=10377019
+== INC-807 · verificar · alumno E023 · semilla 23
+OK    Incidente INC-807 roto para E023 (semilla 23) el 2026-12-03 14:49 · ESTADO a VARCHAR2(15)
+FALLO PAGO_PENDIENTE.ESTADO ampliada a VARCHAR2(15): hay '10', se esperaba '15'
+FALLO sesiones con PAGO_PENDIENTE bloqueada: hay '1', se esperaba '0'
