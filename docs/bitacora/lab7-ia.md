@@ -1,36 +1,26 @@
 He leído la política de uso de IA de la asignatura.
 
-# Declaración de uso de IA · Lab 7 · E023
+# Declaración de uso de IA — Laboratorio 7
 
-<!--
-CÓMO SE RELLENA (léelo y borra este comentario si quieres; el script de evaluación lo ignora)
-- La PRIMERA línea es obligatoria y no se toca: «He leído la política de uso de IA de la asignatura.»
-- Copia este archivo como docs/bitacora/lab7-ia.md (junto a lab7-respuestas.md) y pon tu código en el título.
-  Cada laboratorio tiene el suyo: el del Lab 6 (lab6-ia.md) no se toca.
-- Si NO has usado IA: deja solo la línea «No he usado IA.» y borra la entrada de ejemplo.
-- Si la has usado: borra la línea «No he usado IA.» y escribe UNA entrada por cada uso, con los 7 campos.
-  Un campo vacío es una entrada incompleta (D3: −0,5 por entrada).
-- Preguntar a la IA como tutor o corregir la ortografía de un texto propio está permitido: decláralo también.
-  Si no copiaste código, escribe «no aplica» en «Código recibido» y en «Evidencia de ejecución» (no cuentan como vacíos).
-  Los demás campos son siempre obligatorios.
-- Una entrada con TODOS los campos vacíos (la de ejemplo sin tocar) no cuenta: se ignora.
-- El código copiado de una IA puntúa si lo EJECUTAS en tu contenedor, lo EXPLICAS con tus palabras,
-  dices para qué lo usaste y adjuntas aquí el código y el prompt LITERAL.
--->
+Alumno: E023
 
-No he usado IA.
+## Uso 1 — Corrección ortográfica
 
-## Entrada 1
-- **Herramienta:** 
-- **Prompt (literal, copiado tal cual):**
-```text
+- **Herramienta:** ChatGPT.
+- **Prompt literal :** "Corrige únicamente las faltas de ortografía, las tildes y los errores de puntuación de mi documento lab7-respuestas.md, sin modificar las explicaciones técnicas ni los resultados obtenidos".
+- **Código recibido:** No aplica.
+- **Dónde lo usé:** docs/bitacora/lab7-respuestas.md.
+- **Propósito:** Mejorar la corrección ortográfica y gramatical del documento.
+- **Qué hace:** Corrige errores de escritura sin alterar el contenido técnico.
+- **Evidencia de ejecución:** No aplica.
 
-```
-- **Código recibido (el fragmento, o la ruta del archivo donde está):**
-```sql
+## Uso 2 — Formato de evidencias
 
-```
-- **Dónde lo usé (parte, script o pregunta):** 
-- **Propósito (para qué lo necesitaba):** 
-- **Qué hace (con mis palabras; línea a línea si es SQL corto):** 
-- **Evidencia de ejecución (archivo de docs/bitacora/lab7/evidencia con mi cabecera):** 
+- **Herramienta:** ChatGPT.
+- **Prompt literal :** "Indícame cómo organizar las referencias a mis archivos de evidencia en Markdown para que tengan un formato uniforme, sin modificar los archivos originales ni sus resultados".
+- **Código recibido:** No aplica.
+- **Dónde lo usé:** Referencias a evidencias en docs/bitacora/lab7-respuestas.md.
+- **Propósito:** Mejorar la presentación y legibilidad de la documentación.
+- **Qué hace:** Unifica el formato de las referencias a las evidencias, respetando sus nombres y contenido original.
+- **Evidencia de ejecución:** No aplica.
+

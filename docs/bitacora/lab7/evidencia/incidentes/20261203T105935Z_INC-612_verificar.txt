@@ -1,0 +1,10 @@
+== EVIDENCIA alumno=E023 hora=2026-12-03T10:59:35Z origen=t6/INC-612_verificar
+== EVIDENCIA contenedor=5c33c64d7289 dbid=1509902213 arranque=2026-12-03T10:02:45 scn=8352062
+== INC-612 · verificar · alumno E023 · semilla 23
+
+Session altered.
+
+OK    Incidente INC-612 roto para E023 (semilla 23) el 2026-12-03 10:59 · correo de prueba Cliente19653@TiendaSur.es
+FALLO CLIENTE tiene un índice basado en función
+FALLO La búsqueda por correo va por índice (no recorre CLIENTE entera)
+FALLO Lecturas de la búsqueda por correo: 1426

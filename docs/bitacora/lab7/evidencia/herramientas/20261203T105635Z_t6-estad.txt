@@ -1,0 +1,42 @@
+== EVIDENCIA alumno=E023 hora=2026-12-03T10:56:35Z origen=t6/estad
+== EVIDENCIA contenedor=5c33c64d7289 dbid=1509902213 arranque=2026-12-03T10:02:45 scn=8350973
+== 1 · Estadísticas de la tabla T6.CESTA ==
+
+TABLE_NAME           NUM_ROWS     BLOCKS AVG_ROW_LEN LAST_ANALYZED       STALE LOCKED
+------------------ ---------- ---------- ----------- ------------------- ----- ------
+CESTA                     100          5          16 2026-12-03 10:56:34 YES   ALL
+== 2 · Cambios desde la última recogida (DBA_TAB_MODIFICATIONS; obsoleta si pasan del 10 %) ==
+
+   INSERTS    UPDATES    DELETES TRU PCT_CAMBIO
+---------- ---------- ---------- --- ----------
+    173000          0          0 NO      173000
+== 3 · Columnas: lo que sabe el optimizador de cada una ==
+
+COLUMN_NAME                    NUM_DISTINCT  NUM_NULLS   DENSITY    BUCKETS HISTOGRAM       LAST_ANALYZED
+------------------------------ ------------ ---------- --------- ---------- --------------- -------------------
+ID_CLIENTE                              100          0  0.010000          1 NONE            2026-12-03 10:56:34
+ID_PEDIDO                               100          0  0.010000          1 NONE            2026-12-03 10:56:34
+TS                                        1          0  1.000000          1 NONE            2026-12-03 10:56:34
+== 4 · Extensiones (grupos de columnas y expresiones) ==
+== 5 · Estadísticas PENDIENTES (recogidas con PUBLISH = FALSE, aún sin publicar) ==
+== 6 · Historial: versiones anteriores que se pueden restaurar ==
+
+CUANDO
+-------------------
+2026-12-03 10:56:34
+2026-12-03 10:56:34
+== 7 · Preferencias que usará la próxima recogida ==
+
+PREFERENCIA
+-------------
+VALOR
+----------------------------------------------------------------------------------------------------------------------------------
+PUBLISH
+TRUE
+
+METHOD_OPT
+FOR ALL COLUMNS SIZE AUTO
+
+STALE_PERCENT
+10
+
