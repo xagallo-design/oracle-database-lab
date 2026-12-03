@@ -1,0 +1,43 @@
+== EVIDENCIA alumno=E023 hora=2026-12-03T10:56:26Z origen=t6/salud
+== EVIDENCIA contenedor=5c33c64d7289 dbid=1509902213 arranque=2026-12-03T10:02:45 scn=8350596
+== 1 · Carga frente a capacidad: AAS por minuto (V$CON_SYSMETRIC_HISTORY) y CPU_COUNT ==
+
+MINUT        AAS
+----- ----------
+10:52        .04
+10:53        .18
+10:54        .04
+10:55          0
+10:56          0
+
+SEMAFORO
+----------------------------------------------------------------------------------------------------
+VERDE    AAS máximo .2 con CPU_COUNT 2: hay holgura
+== 2 · En qué se va el tiempo (ASH, muestras de 1 s de sesiones activas de esta PDB) ==
+
+WAIT_CLASS     EVENTO                                     MUESTRAS    PCT
+-------------- ---------------------------------------- ---------- ------
+CPU            ON CPU                                            9   75.0
+Other          enq: CR - block range reuse ckpt                  1    8.3
+User I/O       db file scattered read                            1    8.3
+Other          enq: TX - contention                              1    8.3
+== 3 · Quién lo consume: SQL_ID y módulo con más muestras ==
+
+SQL_ID        MODULE           ACTION           MUESTRAS    PCT TEXTO
+------------- ---------------- -------------- ---------- ------ --------------------------------------------
+9aqqpjpj3kt07 dbms_stats: gath "T6"."IX_T6_C1          2   22.2 select /*+ opt_param('_optimizer_use_auto_in
+              er index stats   4_PEND"
+
+2pkpuk0vd342z sqlplus@5c33c64d                         2   22.2 insert into  wrh$_mvparameter   (dbid, per_p
+              7289 (TNS V1-V3)
+
+857sdqpdum9ub dbms_stats: gath "T6"."IX_T6_PE          1   11.1 select /*+ opt_param('_optimizer_use_auto_in
+              er index stats   D_CLIENTE"
+
+643gp3rpwq7w1 dbms_stats: gath "T6"."PK_T6_PE          1   11.1 select /*+ opt_param('_optimizer_use_auto_in
+              er index stats   DIDO"
+
+62ugxgb29707g dbms_stats: gath T6.PEDIDO               1   11.1 /* SQL Analyze(0) */ select /*+  full(t)
+              er table stats
+
+-- Siguiente paso: con el SQL_ID de arriba, «t6 plan SQL_ID» (playbook PB-2). Con esperas de una sola clase, PB-1 rama 2.

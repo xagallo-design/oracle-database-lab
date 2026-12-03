@@ -1,0 +1,10 @@
+== EVIDENCIA alumno=E023 hora=2026-12-03T11:00:47Z origen=t6/INC-605_verificar
+== EVIDENCIA contenedor=5c33c64d7289 dbid=1509902213 arranque=2026-12-03T10:02:45 scn=8353219
+== INC-605 · verificar · alumno E023 · semilla 23
+
+Session altered.
+
+OK    Incidente INC-605 roto para E023 (semilla 23) el 2026-12-03 10:56 · cesta con 173000 filas nuevas
+OK    Estadísticas de CESTA: 173100 filas frente a 173100 reales
+OK    El informe une con HASH JOIN (sin bucles anidados por cada cesta)
+INFO  Estadísticas de CESTA bloqueadas ahora: NO (válido si están al día; justifícalo en la bitácora)

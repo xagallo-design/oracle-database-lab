@@ -1,0 +1,9 @@
+== EVIDENCIA alumno=E023 hora=2026-12-03T10:58:11Z origen=t6/INC-611_verificar
+== EVIDENCIA contenedor=5c33c64d7289 dbid=1509902213 arranque=2026-12-03T10:02:45 scn=8351668
+== INC-611 · verificar · alumno E023 · semilla 23
+
+Session altered.
+
+OK    Incidente INC-611 roto para E023 (semilla 23) el 2026-12-03 10:58 · listado de Ciudad1319 / COM11
+FALLO Clientes estimados en Ciudad1319 / COM11: 3 (reales 49)
+FALLO Existe la extensión (CIUDAD, COMUNIDAD) con estadísticas
